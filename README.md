@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0455-assign-cookies](https://github.com/PratyushSengupta/AlgoForge/tree/master/0455-assign-cookies) |
 | [0485-max-consecutive-ones](https://github.com/PratyushSengupta/AlgoForge/tree/master/0485-max-consecutive-ones) |
 | [0506-relative-ranks](https://github.com/PratyushSengupta/AlgoForge/tree/master/0506-relative-ranks) |
+| [0674-longest-continuous-increasing-subsequence](https://github.com/PratyushSengupta/AlgoForge/tree/master/0674-longest-continuous-increasing-subsequence) |
 | [0905-sort-array-by-parity](https://github.com/PratyushSengupta/AlgoForge/tree/master/0905-sort-array-by-parity) |
 | [1254-number-of-closed-islands](https://github.com/PratyushSengupta/AlgoForge/tree/master/1254-number-of-closed-islands) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/PratyushSengupta/AlgoForge/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
